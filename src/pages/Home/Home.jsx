@@ -26,8 +26,11 @@ export default function Home() {
             </section>
 
             <main className={styles.container}>
-                {cards.map((item) => (
-                    <Card key={item.id} card={item} />
+                {cards.map((card) => (
+                    <Card
+                        key={card.id}
+                        {...card}
+                    />
                 ))}
             </main>
         </>

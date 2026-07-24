@@ -7,6 +7,9 @@
     box-shadow: 3px 3px 10px gray;
     line-height: 1.25;
     padding: 16px;
+    flex: auto;
+    display: flex;
+    flex-direction: column;
 }
 
 .card img {
@@ -23,6 +26,9 @@
 
 .descricao {
     margin-bottom: 5px;
+    text-align: justify;
+    text-indent: 2rem;
+    flex-grow: 1;
 }
 
 .card span {
